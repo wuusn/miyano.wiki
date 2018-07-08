@@ -49,6 +49,6 @@ It's used in the *Home Page* and *Tag Page*, so it has all posts and tags, and *
 
 * `text` - unconverted/origin bear text
 
-* content_no_assets - if you want to post all content on the **Home Page**. Better speed without assets(imgs, files).
+* `content_no_assets` - if you want to post all content on the **Home Page**. Better speed without assets(imgs, files).
 
-* content_for_homepage - if you want to post all content with asserts on the **Home Page**. 
+* `content_for_homepage` - if you want to post all content with asserts on the **Home Page**. 
