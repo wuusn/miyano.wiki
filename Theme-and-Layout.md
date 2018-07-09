@@ -52,3 +52,5 @@ It's used in the *Home Page* and *Tag Page*, so it has all posts and tags, and *
 * `content_no_assets` - if you want to post all content on the **Home Page**. Better speed without assets(imgs, files).
 
 * `content_for_homepage` - if you want to post all content with asserts on the **Home Page**. 
+
+**Check the default layout as an example: [Miyano Template](https://github.com/wuusn/miyano_template).**
